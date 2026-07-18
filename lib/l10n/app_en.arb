@@ -1,0 +1,81 @@
+{
+  "@@locale": "en",
+  "appTitle": "Boil an Egg",
+  "@appTitle": {
+    "description": "App title / on-screen heading"
+  },
+  "modeSoft": "Soft-boiled",
+  "@modeSoft": {
+    "description": "Shortest doneness level, ~4 minutes"
+  },
+  "modeJammy": "Jammy",
+  "@modeJammy": {
+    "description": "Medium doneness level, ~6 minutes"
+  },
+  "modeHard": "Hard-boiled",
+  "@modeHard": {
+    "description": "Longest doneness level, ~10 minutes"
+  },
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "description": "Abbreviated minutes label shown on a mode chip",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "stageRaw": "Raw",
+  "@stageRaw": {
+    "description": "Egg stage label for the first few seconds of cooking"
+  },
+  "stageWhiteSetting": "White is setting…",
+  "@stageWhiteSetting": {
+    "description": "Egg stage label while the white is turning opaque"
+  },
+  "stageDone": "Done!",
+  "@stageDone": {
+    "description": "Egg stage label once the timer reaches the target time"
+  },
+  "buttonStart": "Start",
+  "@buttonStart": {
+    "description": "Button label to begin the timer"
+  },
+  "buttonPause": "Pause",
+  "@buttonPause": {
+    "description": "Button label to pause the running timer"
+  },
+  "buttonResume": "Resume",
+  "@buttonResume": {
+    "description": "Button label to resume a paused timer"
+  },
+  "buttonStop": "Stop",
+  "@buttonStop": {
+    "description": "Button label to silence the ringing alarm"
+  },
+  "buttonReset": "Reset",
+  "@buttonReset": {
+    "description": "Button label to clear the current timer"
+  },
+  "notificationTitle": "Egg is ready! 🥚",
+  "@notificationTitle": {
+    "description": "Title of the alarm notification shown when the egg is done"
+  },
+  "notificationBody": "\"{modeLabel}\" — time to take the egg out of the pot",
+  "@notificationBody": {
+    "description": "Body of the alarm notification shown when the egg is done",
+    "placeholders": {
+      "modeLabel": {
+        "type": "String"
+      }
+    }
+  },
+  "languageMenuLabel": "Language",
+  "@languageMenuLabel": {
+    "description": "Tooltip for the top-right language picker icon button"
+  },
+  "languageSystemDefault": "System",
+  "@languageSystemDefault": {
+    "description": "Menu option to follow the device's system language instead of a manually picked one"
+  }
+}

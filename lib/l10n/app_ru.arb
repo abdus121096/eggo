@@ -1,0 +1,20 @@
+{
+  "@@locale": "ru",
+  "appTitle": "Варка яйца",
+  "modeSoft": "Всмятку",
+  "modeJammy": "В мешочек",
+  "modeHard": "Вкрутую",
+  "minutesShort": "{minutes} мин",
+  "stageRaw": "Сырое",
+  "stageWhiteSetting": "Белок схватывается…",
+  "stageDone": "Готово!",
+  "buttonStart": "Старт",
+  "buttonPause": "Пауза",
+  "buttonResume": "Продолжить",
+  "buttonStop": "Стоп",
+  "buttonReset": "Сброс",
+  "notificationTitle": "Яйцо готово! 🥚",
+  "notificationBody": "«{modeLabel}» — самое время достать яйцо из кастрюли",
+  "languageMenuLabel": "Язык",
+  "languageSystemDefault": "Системный"
+}

@@ -1,0 +1,20 @@
+{
+  "@@locale": "es",
+  "appTitle": "Cocer un huevo",
+  "modeSoft": "Pasado por agua",
+  "modeJammy": "Mollet",
+  "modeHard": "Duro",
+  "minutesShort": "{minutes} min",
+  "stageRaw": "Crudo",
+  "stageWhiteSetting": "La clara se está cuajando…",
+  "stageDone": "¡Listo!",
+  "buttonStart": "Iniciar",
+  "buttonPause": "Pausa",
+  "buttonResume": "Continuar",
+  "buttonStop": "Parar",
+  "buttonReset": "Reiniciar",
+  "notificationTitle": "¡El huevo está listo! 🥚",
+  "notificationBody": "«{modeLabel}» — es hora de sacar el huevo de la olla",
+  "languageMenuLabel": "Idioma",
+  "languageSystemDefault": "Sistema"
+}
